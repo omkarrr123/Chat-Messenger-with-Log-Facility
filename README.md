@@ -8,7 +8,7 @@ Chat Messenger with Log Facility is a networking-based Java application designed
 
 It provides real-time text messaging and automatically maintains chat records in log files. The project demonstrates practical implementation of network communication, TCP/IP concepts, and file-based logging in Java.
 
-## Features
+ Features
 
 - Peer-to-Peer Communication: Enables direct communication between connected clients using Java Sockets.
 - Real-Time Messaging: Supports instant text-based communication.
@@ -17,7 +17,7 @@ It provides real-time text messaging and automatically maintains chat records in
 - Cross-Platform Compatibility: Runs on different operating systems with a Java Runtime Environment (JRE).
 - Extensible Architecture: Can be extended with group messaging, file sharing, and encryption.
 
-echnologies Used
+Technologies Used
 
 - Programming Language: Java
 - Networking: Java Socket Programming
